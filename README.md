@@ -1,3 +1,17 @@
+<div align="center">
+
+<img src="docs/banner.png" alt="IKUN-Web · 小黑子服务中心 v3.0 🐔🏀" width="100%" />
+
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="badge" />
+<img src="https://img.shields.io/badge/22%20files-0ea5e9?style=for-the-badge&logo=files&logoColor=white" alt="badge" />
+<img src="https://img.shields.io/badge/css-6366f1?style=for-the-badge" alt="badge" />
+<img src="https://img.shields.io/badge/entertainment-6366f1?style=for-the-badge" alt="badge" />
+<img src="https://img.shields.io/badge/fan--site-6366f1?style=for-the-badge" alt="badge" />
+
+</div>
+
+---
+
 # IKUN-Web · 小黑子服务中心 v3.0 🐔🏀
 
 > 练习时长两年半的单文件梗文化站点。v3.0 为完整重制版：**一个 HTML 文件，零依赖、零构建**，可直接双击打开，也可丢进仓库由 GitHub Pages 直接渲染。
